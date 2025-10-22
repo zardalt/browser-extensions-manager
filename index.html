@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang = "en-US">
+  <head>
+    <link rel = "icon" href = "assets/images/favicon-32x32.png">
+    <title>Browser Extension List</title>
+    <meta charset = "UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A browser extension manager that helps you organize your extensions">
+    <link rel="stylesheet" href="styles.css">
+    
+    <script src = "script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <div class = "site-name">
+        <img src = "assets/images/logo.svg"
+        alt = "Extensions logo"
+        decoding = "async"
+        loading = "eager"
+        class = "logo"
+        aria-hidden = "true"
+        >
+        <p>Extensions</p>
+      </div>
+      <div class = "dark-light-mode">
+        <button data-color-before = "hsl(226, 11%, 37%)" data-color-after = "hsl(3, 77%, 44%)">
+          <!-- <img src = "assets/images/icon-sun.svg"
+          alt = "Toggle light or dark mode"
+          decoding = "async"
+          loading = "eager"
+          class = "color-scheme"
+          aria-label = "Toggle light or dark mode"
+          > -->
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <div class = "main-head">
+        <h1>Extensions List</h1>
+        <div class = "filters">
+          <button class = "all selected">All</button>
+          <button class = "active">Active</button>
+          <button class = "inactive">Inactive</button>
+        </div>
+      </div>
+
+      <section class = "extensions">
+        <ul></ul>
+      </section>
+    </main>
+  </body>
+</html>
